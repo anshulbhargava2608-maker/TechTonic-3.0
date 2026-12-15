@@ -1,0 +1,139 @@
+Great platformers feel effortless because the game secretly helps you behind the scenes. Here is how those invisible tricks work, using Celeste as our prime example.
+
+
+
+
+
+================================================================================
+
+1. COYOTE TIME
+
+================================================================================
+
+
+
+* What it is & how it works:
+
+  Named after Wile E. Coyote hovering off a cliff, this is a tiny grace period (around 0.1 seconds) after walking off a ledge where you can still jump. A hidden countdown timer starts the moment your feet leave the ground; as long as time remains, your jump still counts.
+
+
+
+* Why games use it & Celeste example:
+
+  Human reaction times aren't instant. In Celeste, if you dash off a ledge and hit jump a split second too late in mid-air, coyote time lets you pull off a "hyperdash" anyway, bridging the gap between what you see and what your thumb does.
+
+
+
+* Difficulty & frustration:
+
+  It eliminates that infuriating "I totally pressed jump!" feeling at cliff edges without making the actual platforming easier.
+
+
+
+
+
+================================================================================
+
+2. JUMP BUFFERING
+
+================================================================================
+
+
+
+* What it is & how it works:
+
+  The safety net for jumping too early. If you hit jump right before touching the ground, the game saves that input on a tiny timer and triggers the jump the exact frame your feet land.
+
+
+
+* Why it feels responsive & Celeste example:
+
+  In Celeste's fast-paced rooms, you are constantly chaining wall-jumps and dashes. Buffering ensures that tapping jump a millisecond before hitting a wall or floor immediately launches Madeline upward instead of dropping you into spikes.
+
+
+
+
+
+================================================================================
+
+3. VARIABLE JUMP HEIGHT
+
+================================================================================
+
+
+
+* What it is & how it works:
+
+  You control jump height by how long you hold the button. Holding it gives full upward momentum; releasing early cuts your upward speed and pulls you back down for a short hop.
+
+
+
+* Why designers use it & Celeste example:
+
+  It gives you fine-tuned control with one button. In Celeste, a quick tap lets Madeline hop cleanly under low-hanging ceiling spikes, while holding the button clears wide gaps—making movement feel expressive and exact.
+
+
+
+
+
+================================================================================
+
+4. AIR CONTROL
+
+================================================================================
+
+
+
+* What it is & how it works:
+
+  Your ability to steer left or right while airborne. Unlike real-world physics, games apply mid-air acceleration so you can adjust your trajectory after leaving the ground.
+
+
+
+* Precision & Celeste example:
+
+  High air control lets you weave through hazards mid-jump. In Celeste, you can leap off a wall, steer around floating dust bunnies in mid-air, and still stick a landing on a tiny crumbling block.
+
+
+
+
+
+================================================================================
+
+5. PLAYER FEEDBACK & GAME FEEL
+
+================================================================================
+
+
+
+* Visuals, audio, and animations:
+
+  Every action triggers an instant reaction—squash-and-stretch animations, puffs of dust, and crisp sound effects—so you always feel connected to your character.
+
+
+
+* Satisfaction & Celeste example:
+
+  "Game feel" comes from layering tiny sensory details. When Madeline dashes in Celeste, the screen subtly shakes, time freezes for a split second (hit-stop), her hair turns blue, and a punchy sound plays. That immediate feedback makes every move feel snappy and weighty.
+
+
+
+
+
+================================================================================
+
+6. LEVEL DESIGN & DIFFICULTY
+
+================================================================================
+
+
+
+* Introducing challenges:
+
+  Good levels teach without tutorials using a "safe-then-risky" approach. Celeste first introduces moving traffic blocks over solid ground where failing just drops you safely, before placing them over bottomless pits and combining them with other hazards.
+
+
+
+* Encouraging retries:
+
+  Games keep you hooked by removing the punishment for losing. In Celeste, dying respawns you at the start of the exact same room in less than a second with zero loading screens, turning failure into a painless "one more try" loop.
